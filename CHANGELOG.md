@@ -1,3 +1,17 @@
+## 2.7.5 (2026-11-30)
+
+### Dependency updates
+
+- violations lib 3.0.4 ([6e6c7](https://github.com/tomasbjerre/violations-git-lib/commit/6e6c7883a2758e9) Tomas Bjerre)  
+- update dependency gradle to v9.9.3 (#31) ([10d7c](https://github.com/tomasbjerre/violations-git-lib/commit/10d7ccecbe390e4) renovate[bot])  
+- update dependency gradle to v9.9.2 (#30) ([0c7d2](https://github.com/tomasbjerre/violations-git-lib/commit/0c7d2d71738b13f) renovate[bot])  
+- update dependency tools.jackson.core:jackson-databind to v3.3.0 (#29) ([811d1](https://github.com/tomasbjerre/violations-git-lib/commit/811d19dae332f43) renovate[bot])  
+- update dependency tools.jackson.core:jackson-core to v3.3.0 (#28) ([fc65a](https://github.com/tomasbjerre/violations-git-lib/commit/fc65ab904e808f5) renovate[bot])  
+- update dependency gradle to v9.9.1 (#27) ([b4d9a](https://github.com/tomasbjerre/violations-git-lib/commit/b4d9ac1e88df107) renovate[bot])  
+- update dependency org.eclipse.jgit:org.eclipse.jgit to v7.8.1.202611041320-r (#26) ([f5cfe](https://github.com/tomasbjerre/violations-git-lib/commit/f5cfe4c16458a6b) renovate[bot])  
+- update dependency gradle to v9.9.0 (#25) ([0f130](https://github.com/tomasbjerre/violations-git-lib/commit/0f1309485a356d3) renovate[bot])  
+- update plugin se.bjurr.gradle.shadow to v2.4.5 (#24) ([cf41f](https://github.com/tomasbjerre/violations-git-lib/commit/cf41f85b06db1aa) renovate[bot])  
+- update plugin se.bjurr.gradle.bundle-jar to v2.4.5 (#23) ([aed4c](https://github.com/tomasbjerre/violations-git-lib/commit/aed4c132f665b0f) renovate[bot])  
 ## 2.7.4 (2026-10-28)
 
 ### Dependency updates
